@@ -79,6 +79,8 @@ namespace LosSantosRED.lsr
         }
         public void OnLostWanted()
         {
+            if (CurrentHistory == null) return;
+
             CurrentHistory.DateTimeLastWantedEnded = Player.PoliceResponse.DateTimeLastWantedEnded;
             EntryPoint.WriteToConsole($"POLICE RESPONSE: Lost Wanted DateTimeLastWanted: {CurrentHistory.DateTimeLastWantedEnded} Current: {Time.CurrentDateTime}");
             CurrentHistory.ExpirationDate = Player.PoliceResponse.DateTimeLastWantedEnded.AddHours(LastWantedMaxLevel * Settings.SettingsManager.CriminalHistorySettings.CalendarTimeExpireWantedMultiplier);

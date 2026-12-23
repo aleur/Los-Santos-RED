@@ -50,6 +50,7 @@ public class Property : GameLocation
             MapIconColorString = (IsOwned ? "Green" : "White");
             Blip.Sprite = IsOwned ? (BlipSprite) 369 : (BlipSprite) 357;
             Blip.Color = Color.FromName(IsOwned ? "Green" : "White");
+            Blip.Name = TypeName;
         }
         if (IsOwned)
         {
