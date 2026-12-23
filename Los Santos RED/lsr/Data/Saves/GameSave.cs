@@ -606,7 +606,7 @@ namespace LosSantosRED.lsr.Data
                     MyVeh.SimpleInventory.Add(modItems.Get(stest.ModItemName), stest.RemainingPercent);
                 }
                 MyVeh.CashStorage.StoredCash = OwnedVehicleVariation.StoredCash;
-                player.VehicleOwnership.TakeOwnershipOfVehicle(MyVeh, false);
+                player.VehicleOwnership.TakeOwnershipOfVehicle(MyVeh, false, OwnedVehicleVariation.IsWanted);
                 if (OwnedVehicleVariation.LastPosition != Vector3.Zero)
                 {
                     NewVehicle.Position = OwnedVehicleVariation.LastPosition;

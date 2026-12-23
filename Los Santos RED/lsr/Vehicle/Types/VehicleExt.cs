@@ -734,11 +734,12 @@ namespace LSR.Vehicles
             {
                 DescriptionColor = Vehicle.PrimaryColor;
             }
-            if (IsStolen && WasReportedStolen && CarPlate != null && !CarPlate.IsWanted)
+            if (/*IsStolen && WasReportedStolen && */CarPlate != null && !CarPlate.IsWanted)
             {
                 CarPlate.IsWanted = true;
             }
             HasBeenSeenByPoliceDuringWanted = true;
+            EntryPoint.WriteToConsole($"POLICE SEEN PLAYER VEHICLE");
             //if (IsStolen && !WasReportedStolen)
             //{
             //    WasReportedStolen = true;
