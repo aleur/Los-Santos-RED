@@ -247,6 +247,8 @@ namespace LosSantosRED.lsr.Data
                         }
                     }
                     vss.VehicleVariation = NativeHelper.GetVehicleVariation(car.Vehicle);
+                    vss.VehicleVariation.LicensePlate.IsWanted = car.CarPlate.IsWanted;
+                    EntryPoint.WriteToConsole($"{vss.ModelName} WANTED PLATE SAVED AS {vss.VehicleVariation.LicensePlate.IsWanted}");
                     OwnedVehicleVariations.Add(vss);
                 }
             }

@@ -116,7 +116,10 @@ public class VehicleOwnership
         { 
             return; 
         }
-        if (!isWanted) toOwn.SetNotWanted();
+        if (!isWanted)
+        {
+            toOwn.SetNotWanted();
+        }
         toOwn.AddOwnership();
         Player.VehicleManager.OnTookOwnership(toOwn);
         OwnedVehicles.Add(toOwn);
